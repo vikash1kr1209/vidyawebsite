@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gallery of VIDYA LIBRARY – View our beautiful study spaces and facilities.">
+    <title>Gallery - VIDYA LIBRARY</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-book"></i> VIDYA LIBRARY
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="facilities.html" class="nav-link">Facilities</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link active">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="membership.html" class="nav-link">Plans</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>Explore Our Beautiful Study Spaces</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="study-areas">Study Areas</button>
+                <button class="filter-btn" data-filter="facilities">Facilities</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Study Area 1 -->
+                <div class="gallery-item" data-filter="study-areas">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Study+Area+1" alt="Quiet Study Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Quiet Study Area</h3>
+                            <p>Peaceful zones designed for deep focus</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Study+Area+1', 'Quiet Study Area')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Study Area 2 -->
+                <div class="gallery-item" data-filter="study-areas">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Study+Area+2" alt="Individual Carrels" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Individual Carrels</h3>
+                            <p>Private study spaces with seating</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Study+Area+2', 'Individual Carrels')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facilities 1 -->
+                <div class="gallery-item" data-filter="facilities">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=WiFi+Setup" alt="WiFi Connectivity" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>High-Speed WiFi</h3>
+                            <p>Modern internet infrastructure</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=WiFi+Setup', 'High-Speed WiFi Setup')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facilities 2 -->
+                <div class="gallery-item" data-filter="facilities">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Power+Setup" alt="Power Outlets" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Power at Every Seat</h3>
+                            <p>Convenient charging stations</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Power+Setup', 'Power Outlets Setup')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facilities 3 -->
+                <div class="gallery-item" data-filter="facilities">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Washroom" alt="Clean Washrooms" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Clean Washrooms</h3>
+                            <p>Well-maintained facilities</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Washroom', 'Clean Washrooms')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events 1 -->
+                <div class="gallery-item" data-filter="events">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Orientation" alt="Student Orientation" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Student Orientation</h3>
+                            <p>New member onboarding session</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Orientation', 'Student Orientation Event')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Study Area 3 -->
+                <div class="gallery-item" data-filter="study-areas">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Group+Study" alt="Group Study Area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Group Study Area</h3>
+                            <p>Collaborative learning space</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Group+Study', 'Group Study Area')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facilities 4 -->
+                <div class="gallery-item" data-filter="facilities">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Water+Station" alt="Water Station" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>RO Water Station</h3>
+                            <p>Pure drinking water facility</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Water+Station', 'RO Water Station')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events 2 -->
+                <div class="gallery-item" data-filter="events">
+                    <img src="https://via.placeholder.com/350x350/0066cc/ffffff?text=Study+Tips" alt="Motivational Session" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3>Study Tips Session</h3>
+                            <p>Expert guidance workshop</p>
+                            <button class="view-btn" onclick="openLightbox('https://via.placeholder.com/800x600/0066cc/ffffff?text=Study+Tips', 'Study Tips Workshop')">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-image" src="" alt="Gallery Image">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title"></h3>
+            </div>
+            <button class="lightbox-prev" onclick="prevImage()">&#10094;</button>
+            <button class="lightbox-next" onclick="nextImage()">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- Virtual Tour Section -->
+    <section class="virtual-tour">
+        <div class="container">
+            <h2 class="section-title">Can't Visit? Take a Virtual Tour</h2>
+            <p class="section-subtitle">Experience our facilities from anywhere</p>
+            
+            <div class="tour-cards">
+                <div class="tour-card">
+                    <i class="fas fa-video"></i>
+                    <h3>360° Virtual Tour</h3>
+                    <p>Experience our facilities with a complete 360-degree virtual walkthrough</p>
+                    <a href="#" class="btn btn-secondary">Start Tour</a>
+                </div>
+
+                <div class="tour-card">
+                    <i class="fas fa-camera"></i>
+                    <h3>Photo Gallery</h3>
+                    <p>Browse through our extensive collection of high-quality facility photos</p>
+                    <a href="#" class="btn btn-secondary">View Gallery</a>
+                </div>
+
+                <div class="tour-card">
+                    <i class="fas fa-video-camera"></i>
+                    <h3>Video Tour</h3>
+                    <p>Watch a guided video tour of VIDYA LIBRARY with narration</p>
+                    <a href="#" class="btn btn-secondary">Watch Video</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Visit Us?</h2>
+            <p>Book a tour or join our membership to experience VIDYA LIBRARY</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-secondary">Book a Tour</a>
+                <a href="membership.html" class="btn btn-primary">Join Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-book"></i> VIDYA LIBRARY</h3>
+                    <p>Your peaceful self-study destination designed for focused learning and academic excellence.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="membership.html">Membership Plans</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Book a Tour</a></li>
+                        <li><a href="#">Become a Partner</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Vidya Library, near SKMV College, Mirzapur, Nohata, Fatwah, Bihar 803201</p>
+                    <p><i class="fas fa-phone"></i> +91 8271857570, +91 8252150175</p>
+                    <p><i class="fas fa-envelope"></i> info@vidyalibrary.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 VIDYA LIBRARY. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

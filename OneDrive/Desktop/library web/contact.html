@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact VIDYA LIBRARY – Get in touch with us for information, tours, or support.">
+    <title>Contact Us - VIDYA LIBRARY</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-book"></i> VIDYA LIBRARY
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="facilities.html" class="nav-link">Facilities</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="membership.html" class="nav-link">Plans</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd Love to Hear From You</p>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Us</h3>
+                    <p>Vidya Library, near SKMV College</p>
+                    <p>Mirzapur, Nohata, Fatwah</p>
+                    <p>Bihar 803201, India</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:+918271857570">+91 8271857570</a></p>
+                    <p><a href="tel:+918252150175">+91 8252150175</a></p>
+                    <p class="small-text">Available 24/7</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:info@vidyalibrary.com">info@vidyalibrary.com</a></p>
+                    <p><a href="mailto:support@vidyalibrary.com">support@vidyalibrary.com</a></p>
+                    <p class="small-text">Response within 24 hours</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Operating Hours</h3>
+                    <p><strong>Monday - Friday:</strong> 6 AM - 11 PM</p>
+                    <p><strong>Saturday - Sunday:</strong> 24 Hours</p>
+                    <p class="small-text">Members get 24/7 access</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Send us a Message</h2>
+                    <form class="contact-form" id="contactForm" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="membership">Membership Inquiry</option>
+                                <option value="tour">Book a Tour</option>
+                                <option value="facilities">Facilities Question</option>
+                                <option value="support">Technical Support</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to the terms and privacy policy *</label>
+                            <span class="error-message" id="termsError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                    <div class="form-status" id="formStatus"></div>
+                </div>
+
+                <!-- Map Section -->
+                <div class="map-wrapper">
+                    <h2>Find Us on Map</h2>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00601612345678!3d40.71282370000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDC24AwcDAtMjkuN3MgNzTCsDAwcDAuOXc!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="400" style="border: 0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="VIDYA LIBRARY Location"></iframe>
+                    
+                    <div class="map-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Vidya Library, near SKMV College, Mirzapur, Nohata, Fatwah, Bihar 803201</p>
+                        <p><i class="fas fa-phone"></i> +91 8271857570, +91 8252150175</p>
+                        <p><i class="fas fa-envelope"></i> info@vidyalibrary.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions Section -->
+    <section class="quick-actions">
+        <div class="container">
+            <h2 class="section-title">Quick Actions</h2>
+            
+            <div class="actions-grid">
+                <div class="action-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Book a Tour</h3>
+                    <p>Schedule a visit to experience our facilities firsthand</p>
+                    <button class="btn btn-secondary" onclick="scrollToForm()">Request Tour</button>
+                </div>
+
+                <div class="action-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Join Now</h3>
+                    <p>Choose a membership plan and start your learning journey</p>
+                    <a href="membership.html" class="btn btn-secondary">View Plans</a>
+                </div>
+
+                <div class="action-card">
+                    <i class="fas fa-question-circle"></i>
+                    <h3>Get Help</h3>
+                    <p>Browse our FAQ or contact our support team</p>
+                    <a href="index.html#faq" class="btn btn-secondary">View FAQs</a>
+                </div>
+
+                <div class="action-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Partnership</h3>
+                    <p>Interested in becoming a partner? Let's connect</p>
+                    <button class="btn btn-secondary" onclick="scrollToForm()">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Members Say</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Excellent facilities and very professional staff. VIDYA LIBRARY has been instrumental in my academic success!"</p>
+                    <p class="testimonial-author">- Amrita Joshi, JEE Aspirant</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The peaceful environment and top-notch amenities make it the perfect place to study. Highly recommended!"</p>
+                    <p class="testimonial-author">- Nikhil Verma, CA Student</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Great customer service, clean environment, and affordable pricing. I couldn't ask for more!"</p>
+                    <p class="testimonial-author">- Pooja Singh, Law Student</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Join Our Growing Community</h2>
+            <p>Thousands of students trust VIDYA LIBRARY for their studies</p>
+            <a href="membership.html" class="btn btn-primary btn-large">Start Your Journey</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-book"></i> VIDYA LIBRARY</h3>
+                    <p>Your peaceful self-study destination designed for focused learning and academic excellence.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="membership.html">Membership Plans</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Book a Tour</a></li>
+                        <li><a href="#">Become a Partner</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Vidya Library, near SKMV College, Mirzapur, Nohata, Fatwah, Bihar 803201</p>
+                    <p><i class="fas fa-phone"></i> +91 8271857570, +91 8252150175</p>
+                    <p><i class="fas fa-envelope"></i> info@vidyalibrary.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 VIDYA LIBRARY. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
